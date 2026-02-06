@@ -1,0 +1,13 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Edit Event{% endblock %}
+
+{% block body %}
+    <h1>Edit Event</h1>
+
+    {{ include('templates/_form.html.twig', {'button_label': 'Update'}) }}
+
+    <a href="{{ path('app_templates_index') }}">back to list</a>
+
+    {{ include('templates/_delete_form.html.twig') }}
+{% endblock %}

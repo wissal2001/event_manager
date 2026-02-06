@@ -1,0 +1,15 @@
+<h1>Mes réservations</h1>
+
+{% for reservation in reservations %}
+    <div class="card mb-3 p-3">
+        <h3>{{ reservation.event.title }}</h3>
+        <p>Date : {{ reservation.event.date|date('d/m/Y H:i') }}</p>
+
+        <a href="{{ path('reservation_cancel', {id: reservation.id}) }}"
+           class="btn btn-danger">
+           Annuler
+        </a>
+    </div>
+{% else %}
+    <p>Aucune réservation</p>
+{% endfor %}

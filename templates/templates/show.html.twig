@@ -1,0 +1,10 @@
+{% if is_granted('ROLE_USER') %}
+    <a href="{{ path('event_reserve', {id: event.id}) }}" 
+       class="btn btn-success">
+        Réserver
+    </a>
+{% else %}
+    <a href="{{ path('app_login') }}" class="btn btn-primary">
+        Connectez-vous pour réserver
+    </a>
+{% endif %}
